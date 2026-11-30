@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>Cat & Dog Sounds</title>
+<style>body{font-family:system-ui;background:#fdf2f8;text-align:center;padding:40px}button{font-size:64px;padding:24px 32px;margin:12px;border:0;border-radius:24px;background:#fff;box-shadow:0 8px 24px #0002;cursor:pointer}button:active{transform:scale(.95)}p{color:#666}</style>
+<h1>🐱 貓咪叫 &nbsp;·&nbsp; 🐶 狗狗叫</h1><p>點一下就會叫喔（用 Web Audio 即時合成，沒有錄音檔）</p>
+<button onclick="meow()">🐱</button><button onclick="bark()">🐶</button>
+<script>let ctx;function ac(){ctx=ctx||new (AudioContext)();return ctx}function tone(f0,f1,t,d,type='sine'){let a=ac(),o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.setValueAtTime(f0,a.currentTime+t);o.frequency.exponentialRampToValueAtTime(f1,a.currentTime+t+d);g.gain.setValueAtTime(.25,a.currentTime+t);g.gain.exponentialRampToValueAtTime(.01,a.currentTime+t+d);o.connect(g).connect(a.destination);o.start(a.currentTime+t);o.stop(a.currentTime+t+d)}
+function meow(){tone(700,350,0,.35);tone(800,400,.4,.3)}
+function bark(){tone(300,120,0,.12,'square');tone(300,120,.18,.12,'square')}</script>

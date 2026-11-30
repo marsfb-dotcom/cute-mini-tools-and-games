@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Minesweeper 踩地雷</title>
+<style>body{font-family:system-ui;background:#eff6ff;text-align:center;padding:24px}.grid{display:grid;grid-template-columns:repeat(9,36px);gap:4px;justify-content:center}button{width:36px;height:36px;font-size:16px;border:0;border-radius:8px;background:#bfdbfe;cursor:pointer}.open{background:#fff}</style>
+<h1>💣 踩地雷 Minesweeper</h1><p>9×9 · 10 顆地雷 · 點格子翻開</p><div class="grid" id="g"></div><p id="m"></p><button onclick="location.reload()">重新開始</button>
+<script>let N=9,M=10,mines=new Set();while(mines.size<M)mines.add(Math.floor(Math.random()*N*N));
+let g=document.getElementById('g');for(let i=0;i<N*N;i++){let b=document.createElement('button');b.onclick=()=>{if(mines.has(i)){b.textContent='💣';document.getElementById('m').textContent='踩到地雷了！'}else{let x=i%N,y=i/N|0,c=0;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){let nx=x+dx,ny=y+dy;if(nx>=0&&nx<N&&ny>=0&&ny<N&&mines.has(ny*N+nx))c++}b.textContent=c||'';b.className='open';b.disabled=true}};g.appendChild(b)}</script>

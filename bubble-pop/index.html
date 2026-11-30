@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>Bubble Pop 舒壓泡泡</title>
+<style>body{font-family:system-ui;background:#f0fdf4;text-align:center;padding:24px}#a{position:relative;height:420px;background:#fff;border-radius:20px;overflow:hidden}.b{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff9,#7dd3fc);border:2px solid #38bdf8;cursor:pointer}</style>
+<h1>🫧 舒壓泡泡</h1><p>分數：<span id="s">0</span> · 點泡泡就會啵一聲消失</p><div id="a"></div>
+<script>let s=0,a=document.getElementById('a');function spawn(){let b=document.createElement('div');b.className='b';let sz=40+Math.random()*50;b.style.width=b.style.height=sz+'px';b.style.left=Math.random()*85+'%';b.style.top=Math.random()*80+'%';b.onclick=()=>{s++;document.getElementById('s').textContent=s;b.remove();spawn()};a.appendChild(b)}for(let i=0;i<12;i++)spawn()</script>
