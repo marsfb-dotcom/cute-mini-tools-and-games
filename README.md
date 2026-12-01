@@ -1,5 +1,32 @@
-# Cute Mini Tools & Games 🐱🐶
+# 🐱🐶 可愛小工具樂園 Cute Mini Tools & Games
 
+[![Stars](https://img.shields.io/github/stars/marsfb-dotcom/cute-mini-tools-and-games?style=social)](https://github.com/marsfb-dotcom/cute-mini-tools-and-games/stargazers)
+[![Forks](https://img.shields.io/github/forks/marsfb-dotcom/cute-mini-tools-and-games?style=social)](https://github.com/marsfb-dotcom/cute-mini-tools-and-games/forks)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
+> **154 個免費小遊戲與實用工具，免安裝、點了就能玩 — 超舒壓、超可愛，大家都喜歡！**
+> 🎮 **直接玩（GitHub Pages）**：https://marsfb-dotcom.github.io/cute-mini-tools-and-games/
+> ⭐ 喜歡的話，點右上角 **Star** 收藏起來，下次就不會找不到了！
+
+## 🌟 必玩推薦
+- 🫧 **舒壓泡泡 Bubble Pop** — 一戳就啵，壓力瞬間融化
+- 🐱 **貓咪叫／狗狗叫** — 點一下就會叫，療癒滿分
+- 💣 **踩地雷 Minesweeper** — 經典不敗，越玩越上癮
+- 🎲 **擲骰子樂園**、🔮 **神奇八號球**、🥠 **幸運餅乾** — 選擇困難的救星
+- 🍅 **番茄專注鐘**、🔐 **超強密碼產生器**、🍽️ **AA 分帳計算機** — 好玩也實用
+
+## 🤝 第一次來？30 秒上手
+1. 想玩：開上面的 Pages 連結，點任何一張卡就能玩，不用下載。
+2. 想收藏：登入 GitHub，點右上角 ⭐ Star。
+3. 想自己改：點 **Fork** 複製一份到你的帳號，隨你玩。
+4. 想貢獻：看 [GitHub 新手教學](./docs/GITHUB_GUIDE_ZH.md)，第一次送 PR 也不怕。
+
+## 📖 延伸閱讀
+- [GitHub 新手教學：Star、Fork、PR 是什麼？](./docs/GITHUB_GUIDE_ZH.md)
+- [AI 分析：為什麼小工具最容易被分享？](./docs/AI_ANALYSIS_ZH.md)
+- [分享文案包（FB／LINE／Threads 直接複製）](./docs/SHARE_KIT_ZH.md)
+
+---
 A collection of small, fun, open-source web tools and games anyone can open in a browser — no install, no dependencies.
 
 ## What's inside
